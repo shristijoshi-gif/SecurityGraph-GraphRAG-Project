@@ -1,0 +1,39 @@
+# Credentials and secrets — never commit these
+.env
+.env.*
+credentials.json
+credentials.yaml
+*.key
+*.pem
+secrets/
+*Neo4j*.txt
+*neo4j*.txt
+*password*.txt
+*cred*.txt
+
+# Qualys scan exports and any raw security scan data
+*.csv
+*.xml
+
+# Original internal document extract (contains raw brief content)
+references/security-graph-graphrag-brief-v3_original-extract.txt
+
+# Non-project files
+references/Container_Security_InterviewPrep.html
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp / editor files
+*.tmp
+*.bak
+~$*
